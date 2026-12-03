@@ -1,6 +1,7 @@
 ## Hi there! I'm levish.
 
 ### 💼 Experience
+- **Ambassador API Community (Cohort 1)** at [**Next Securities**](https://www.nextsecurities.com/) | Nov '26 - Present
 - **Product Engineer** at [**Extriver**](http://extriver.com) | Nov '26 - Present
 - **Technical Advisor** at SNTC | Aug '26 - Present
 - **Staff Engineer** at [**Sentinel**](https://sentinel.st) - Leading backend development at an SI company | Jul '26 - Present
