@@ -4,7 +4,7 @@
 - **Product Engineer** at [**Extriver Partners**](https://extriver.com/) | Nov '26 - Present
 - **Ambassador, API Community (Cohort 1)** at [**Next Securities**](https://www.nextsecurities.com/) | Nov '26 - Present
 - **Research Contributor (Project-based)** for a [**Cambridge Judge Business School**](https://www.jbs.cam.ac.uk/) research project | Nov '26 - Present
-  Built a reproducible Python and Jupyter workflow with Hyeonbin Jung to validate the dataset and cross-check historical records against archival sources.
+  Built a reproducible Python and Jupyter workflow with [Hyeonbin Jung](https://www.hyeonbin.dev/) to validate the dataset and cross-check historical records against archival sources.
 - **Full-Stack Engineer (Contract)** at [**Transient Lab**](https://www.transientlab.kr/) | Oct '26 - Present
 - **Technical Advisor** at SNTC | Aug '26 - Present
 - **CTO** at **Corpway** | Jul '26 - Present
