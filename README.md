@@ -6,8 +6,6 @@
 - **Research Contributor (Project-based)** for a [**Cambridge Judge Business School**](https://www.jbs.cam.ac.uk/) research project | Nov '26 - Present
   Built a reproducible Python and Jupyter workflow with [Hyeonbin Jung](https://www.hyeonbin.dev/) to validate the dataset and cross-check historical records against archival sources.
 - **Full-Stack Engineer (Contract)** at [**Transient Lab**](https://www.transientlab.kr/) | Oct '26 - Present
-- **Technical Advisor** at SNTC | Aug '26 - Present
-- **CTO** at **Corpway** | Jul '26 - Present
 - **Staff Engineer** at [**BEAUP**](https://beaup.co.kr) - Built a CRM platform for hair salons and spas in South Korea and Vietnam, covering reservations, messaging, and payments | Jul '26 - Present
 - **Staff Engineer** at [**Sentinel**](https://sentinel.st) - Leading backend development at an SI company | Jul '26 - Present
 - **CTO** at [**Scenfit**](https://scenfit.com) | Feb '26 - Present
